@@ -1,0 +1,19 @@
+@media (max-width: 768px) {
+    #carouselExampleSlidesOnly .carousel-item img {
+        height: 250px;
+    }
+
+    .product img {
+        height: 150px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    #carouselExampleSlidesOnly .carousel-item img {
+        height: 200px;
+    }
+
+    .product img {
+        height: 120px;
+    }
